@@ -1,8 +1,3 @@
-import shunyaImg from '@assets/generated_images/shunya_glowing_circuit_diagram.png';
-import chakraImg from '@assets/generated_images/chakra_robot_arm_blueprint.png';
-import yantraImg from '@assets/generated_images/yantra_iot_network_diagram.png';
-import anantaImg from '@assets/generated_images/ananta_sensor_array_system.png';
-import garudaImg from '@assets/generated_images/garuda_drone_technical_blueprint.png';
 import { StaticImageData } from 'next/image';
 
 export interface Course {
@@ -11,7 +6,7 @@ export interface Course {
   name: string;
   tagline: string;
   description: string;
-  image: StaticImageData;
+  image: string;
   level: string;
   duration: string;
   topics: string[];
@@ -24,7 +19,7 @@ export const courses: Course[] = [
     name: 'Paper Circuits',
     tagline: 'Light up your creativity',
     description: 'Discover the magic of electricity through hands-on paper circuit projects. Learn the fundamentals of electrical engineering while creating glowing LED artworks.',
-    image: shunyaImg,
+    image: '/images/shunya_glowing_circuit_diagram.png',
     level: 'Beginner',
     duration: '8 weeks',
     topics: ['Basic Electronics', 'LED Circuits', 'Conductivity', 'Creativity'],
@@ -35,7 +30,7 @@ export const courses: Course[] = [
     name: 'Robotics Fundamentals',
     tagline: 'Build your first robot',
     description: 'Enter the world of robotics by building and programming your own robotic arm. Master mechanical design, servo control, and basic automation.',
-    image: chakraImg,
+    image: '/images/chakra_robot_arm_blueprint.png',
     level: 'Intermediate',
     duration: '10 weeks',
     topics: ['Mechanical Design', 'Servo Motors', 'Programming', 'Automation'],
@@ -46,7 +41,7 @@ export const courses: Course[] = [
     name: 'IoT Networks',
     tagline: 'Connect everything',
     description: 'Explore the Internet of Things by creating connected devices that communicate wirelessly. Build smart home projects and learn network protocols.',
-    image: yantraImg,
+    image: '/images/yantra_iot_network_diagram.png',
     level: 'Intermediate',
     duration: '12 weeks',
     topics: ['WiFi/Bluetooth', 'Sensors', 'Data Transmission', 'Cloud Integration'],
@@ -57,7 +52,7 @@ export const courses: Course[] = [
     name: 'Advanced Sensors',
     tagline: 'Sense the invisible',
     description: 'Dive deep into sensor technology and data collection. Create sophisticated monitoring systems that detect temperature, motion, light, and more.',
-    image: anantaImg,
+    image: '/images/ananta_sensor_array_system.png',
     level: 'Advanced',
     duration: '10 weeks',
     topics: ['Sensor Arrays', 'Data Analysis', 'Smart Systems', 'Real-time Monitoring'],
@@ -68,7 +63,7 @@ export const courses: Course[] = [
     name: 'Drone Engineering',
     tagline: 'Take flight with tech',
     description: 'Design, build, and program your own autonomous drone. Master flight mechanics, GPS navigation, and aerial robotics in this advanced course.',
-    image: garudaImg,
+    image: '/images/garuda_drone_technical_blueprint.png',
     level: 'Advanced',
     duration: '14 weeks',
     topics: ['Flight Mechanics', 'GPS Navigation', 'Autonomous Systems', 'Safety Protocols'],
