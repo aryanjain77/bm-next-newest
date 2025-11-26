@@ -38,6 +38,9 @@
       ],
       "@/app/*": [
         "./app/*"
+      ],
+      "@assets/*": [
+        "./attached_assets/*"
       ]
     }
   },
